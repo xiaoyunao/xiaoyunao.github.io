@@ -2,6 +2,17 @@
 
 ## 2026-10-27
 
+### Export the complete stream animation as a temporary desktop GIF
+
+- Goal: save the current six-stream animation from 0 to 3 Gyr on the Desktop, then remove the one-off export program.
+- Recovery: status/branch/fetch/history and WORKLOG/PLAN read; main/origin synchronized at 35e199d; existing .DS_Store untouched.
+- Export: reused the actual canvas renderer and model in temporary headless Chrome; default view, 48 Myr/s, 1280×720, 20 fps, 1,251 frames including both endpoints. Added a time readout and tail legend to the exported canvas.
+- Output: /Users/island/Desktop/stellar-stream_0-3Gyr.gif; 30,462,575 bytes; 62.55 seconds; infinite loop.
+- Commands: temporary Node/Playwright capture, ffmpeg palettegen/paletteuse, ffprobe, Pillow full-frame decoding and first/final-frame visual inspection.
+- Validation: six streams throughout; exact 0/3000 Myr endpoints; all 1,251 GIF frames decode with 50 ms delays; loop count zero; copied output hash verified.
+- Cleanup: removed .local/temporary-stream-gif entirely, including export script, browser fixture, PNG frames, palette and QA files. No dependencies installed and no website source/assets changed.
+- Remaining issues: none. Next: continue homepage work only when requested; this export requires no deployment.
+
 ### Emphasize Skills keywords, link project names and briefly show core labels
 
 - Goal: bold important Skills terms and link named projects/facilities; remove moving core labels after the opening frames.
