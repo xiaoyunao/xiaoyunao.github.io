@@ -11,8 +11,9 @@
 - Commands: bundle exec jekyll build; generated-HTML assertions; git diff --check.
 - Validation: production build passes; all 11 entries and full-author disclosures retained; no `(including` in rendered publications.
 - Separate cleanup: user rejected the independent ChatGPT Showcase. Deleted /Users/island/Desktop/chatgpt_research_showcase and /tmp/yunao-research-showcase.tar.gz. No GitHub showcase repository existed; the source provider was Sites/Cloudflare artifact hosting.
-- Cloud cleanup limit: Sites has no exposed delete tool; native app control is blocked and Sites management browser navigation timed out. Private Site appgprj_6aea8c24ed0c8191af6fa5dea4a432fb still requires deletion through the Sites UI (slug yunao-xiao-research). Do not recreate it.
-- Next: publish and verify the homepage fix; report the remaining cloud deletion accurately.
+- Cloud cleanup limit: Sites has no exposed delete tool; native app control is blocked and Sites management browser navigation timed out. Follow-up get_site found public access; changed to custom owner-only, verified one owner, zero groups/external visitors. Site appgprj_6aea8c24ed0c8191af6fa5dea4a432fb and its managed source still require permanent deletion through Sites UI (slug yunao-xiao-research). Do not recreate it.
+- Deployment: 6f104571ff83acb7fc18a5c1592f38911b005662 pushed to main; GitHub Pages built without error at 2026-11-04 09:56:36 Asia/Shanghai. Live HTML verified: no including suffix; all 11 entries and author disclosures retained.
+- Next: cloud permanent deletion remains a manual Sites UI action; homepage correction is complete.
 
 ## 2026-10-27
 
