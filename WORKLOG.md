@@ -1,5 +1,19 @@
 # Work log
 
+## 2026-11-04
+
+### Remove redundant authorship reminders from publication summaries
+
+- Goal: remove `(including Yun-Ao Xiao)` after `et al.` in co-authored publication entries.
+- Recovery: status/branch/fetch/history and WORKLOG/PLAN inspected; main ahead one prior export-documentation commit; .DS_Store untouched.
+- Root cause: publication-entry.html added a conditional co-author suffix to every abbreviated author line. Removed that conditional only. Full author lists and name emphasis retained.
+- Files: _includes/publication-entry.html, WORKLOG.md, PLAN.md.
+- Commands: bundle exec jekyll build; generated-HTML assertions; git diff --check.
+- Validation: production build passes; all 11 entries and full-author disclosures retained; no `(including` in rendered publications.
+- Separate cleanup: user rejected the independent ChatGPT Showcase. Deleted /Users/island/Desktop/chatgpt_research_showcase and /tmp/yunao-research-showcase.tar.gz. No GitHub showcase repository existed; the source provider was Sites/Cloudflare artifact hosting.
+- Cloud cleanup limit: Sites has no exposed delete tool; native app control is blocked and Sites management browser navigation timed out. Private Site appgprj_6aea8c24ed0c8191af6fa5dea4a432fb still requires deletion through the Sites UI (slug yunao-xiao-research). Do not recreate it.
+- Next: publish and verify the homepage fix; report the remaining cloud deletion accurately.
+
 ## 2026-10-27
 
 ### Export the complete stream animation as a temporary desktop GIF

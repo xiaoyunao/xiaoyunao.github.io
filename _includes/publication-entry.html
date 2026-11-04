@@ -6,7 +6,7 @@
     {% if paper.status == "preprint" %} · <strong>Preprint</strong>{% endif %}
   </p>
   {% if paper.authors.size > 6 %}
-  <p class="publication-entry__authors">{{ paper.authors | first | escape }} et al.{% if paper.role == "co-author" %} (including <strong>Yun-Ao Xiao</strong>){% endif %}</p>
+  <p class="publication-entry__authors">{{ paper.authors | first | escape }} et al.</p>
   <details class="publication-entry__author-list">
     <summary>All {{ paper.authors.size }} authors</summary>
   {% endif %}
