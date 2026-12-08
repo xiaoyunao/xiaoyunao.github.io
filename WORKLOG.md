@@ -7,7 +7,7 @@
 - Found that the Palomar 5 publication entry lacked figure metadata. Reused the already published Figure 5 crop with descriptive alt text and caption.
 - Documented the image fields for future first-author journal entries and updated PLAN and CHANGELOG.
 - Production-safe Jekyll build and git diff --check passed. Checked that both first-author entries render clickable PNGs with alternative text and captions.
-- Next: verify the live publication list and image files.
+- GitHub Pages built e22876b at 22:38:18 Asia/Shanghai. Verified both first-author entries and matched both live PNGs to their repository files.
 
 ### Align the two Galactic science introductions
 
