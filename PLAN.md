@@ -1,21 +1,19 @@
 # Current plan
 
 ## Objective
-Align the two Galactic science features on the homepage in style, length, paper-link placement and figure captions.
+Provide an illustration for every first-author journal article on Publications.
 
 ## Milestones
-- [x] Match the first-person research summaries and figure-caption style.
-- [x] Give each study a standalone DOI link below its summary.
-- [x] Build and verify the two rendered research rows.
-- [x] Deploy and verify the live homepage (368df2c).
+- [x] Identify missing figure metadata in the Palomar 5 record.
+- [x] Add the existing Palomar 5 figure and document the image fields for future first-author papers.
+- [x] Build and verify both rendered first-author entries.
+- [ ] Deploy and check the live list and image files.
 
 ## Outstanding issues
 - Separate upkeep from November: the rejected private Showcase remains pending deletion in the Sites UI. See WORKLOG for its status.
 
 ## Validation criteria
-- Both rows use two similarly sized paragraphs and a separate journal DOI link.
-- The prose and captions have no inline links or citations. The research block has no general Publications link.
-- The live homepage renders both edited rows.
+- Each first-author article renders a working figure link, alternative text and a descriptive caption.
 
 ## Next recommended steps
-Continue homepage updates as requested.
+Verify the live list after GitHub Pages deploys.

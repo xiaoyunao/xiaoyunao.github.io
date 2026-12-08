@@ -15,6 +15,9 @@ share: false
 comments: false
 verified_on: "2026-12-08"
 sources: ["https://doi.org/10.3847/1538-4357/aec258", "https://arxiv.org/abs/2504.09964", "https://orcid.org/0009-0004-2243-8289"]
+image: "/images/research/pal5-structure.png"
+image_alt: "Stellar density, track, width and star counts along the Palomar 5 stream"
+image_caption: "Stellar density, track and width along the Palomar 5 stream."
 ---
 
 I map the Palomar 5 stellar stream with DESI Legacy Surveys DR10 imaging, accounting for changes in stellar distance along the stream and in imaging depth across the field. Dynamical fits to the measured stream track and width favor an oblate inner-halo potential under the adopted Milky Way model.

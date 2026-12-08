@@ -1,5 +1,6 @@
 ## 2026-12-08
 
+- Add the Palomar 5 figure to Publications so both first-author papers have illustrations.
 - Align the Galactic science introductions, journal links and figure captions.
 - List the Palomar 5 paper as a first-author Astrophysical Journal article and link the journal version from the homepage.
 

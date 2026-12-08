@@ -34,7 +34,7 @@ On another machine, install a compatible Ruby and Bundler first and omit the Mac
 - `_layouts/home.html`, `_layouts/archive.html`, `_layouts/single.html`: homepage, collection lists, and detail-page layouts.
 - `_includes/masthead.html`, `_includes/footer.html`: shared navigation and contact area. `author.phone` and `author.phone_display` in `_config.yml` supply the clickable telephone number.
 - `_config.yml`: site identity, search aliases, author profile, phone number, and avatar filename.
-- `_publications/*.md`: one paper per file, with verified authors, status, dates, journal information, and links.
+- `_publications/*.md`: one paper per file, with verified authors, status, dates, journal information, and links. Give each first-author journal article an `image`, `image_alt`, and descriptive `image_caption` for the Publications list.
 - `_pages/publications.md` and `_includes/publication-entry.html`: publication groups and list presentation.
 - `_data/navigation.yml`: visible menu entries. Unused template pages and sample posts are excluded from the published site in `_config.yml`; replace placeholders and remove the corresponding exclusion before enabling them.
 - `images/`: avatar and research/publication illustrations.

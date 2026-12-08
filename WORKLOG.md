@@ -2,6 +2,13 @@
 
 ## 2026-12-08
 
+### Illustrate every first-author paper on Publications
+
+- Found that the Palomar 5 publication entry lacked figure metadata. Reused the already published Figure 5 crop with descriptive alt text and caption.
+- Documented the image fields for future first-author journal entries and updated PLAN and CHANGELOG.
+- Production-safe Jekyll build and git diff --check passed. Checked that both first-author entries render clickable PNGs with alternative text and captions.
+- Next: verify the live publication list and image files.
+
 ### Align the two Galactic science introductions
 
 - Rewrote both homepage research rows as two similarly sized paragraphs covering data, methods and scientific results.
