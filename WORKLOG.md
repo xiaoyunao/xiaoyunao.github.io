@@ -8,7 +8,7 @@
 - Sources: verified IOP citation metadata and publisher-deposited Crossref record against ORCID and arXiv v2. Online December 8, issue December 10, The Astrophysical Journal 1013(1), 118. Use online date and IOP spellings for all 12 authors.
 - Files: homepage DOI link, publication detail and list, source notes, changelog and continuity docs. The existing detail URL and arXiv link carry forward. List now shows 11 journal articles, two first-author papers and nine co-authored papers.
 - Commands and checks: status/branch/fetch/history, curl for primary records, production-safe Jekyll build, focused generated-HTML assertions for the three pages, and git diff --check. All passed.
-- Next: push main and verify the deployed pages.
+- Deployment: GitHub Pages built 5655c8c at 22:09:51 Asia/Shanghai. Live homepage, list and detail all show the expected DOI, first-author placement and journal citation. No remaining issues for this update.
 
 ## 2026-11-04
 

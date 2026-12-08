@@ -7,7 +7,7 @@ Update the Palomar 5 homepage and publication record for The Astrophysical Journ
 - [x] Cross-check title, author order, citation, and dates against IOP, Crossref, arXiv and ORCID.
 - [x] Update the existing paper, link the DOI from the homepage, and omit empty preprint navigation.
 - [x] Validate the production build and rendered publication sections and links.
-- [ ] Publish via GitHub Pages and verify the live homepage, list and detail page.
+- [x] Publish via GitHub Pages and verify the live homepage, list and detail page (5655c8c).
 
 ## Outstanding issues
 - Separate upkeep from November: the rejected private Showcase remains pending deletion in the Sites UI. See WORKLOG for its status.
@@ -18,4 +18,4 @@ Update the Palomar 5 homepage and publication record for The Astrophysical Journ
 - The list and detail expose journal and arXiv links. The homepage opens the DOI directly.
 
 ## Next recommended steps
-Verify the live deployment after the production build passes.
+Continue publication updates as requested.
