@@ -7,7 +7,7 @@ Align the two Galactic science features on the homepage in style, length, paper-
 - [x] Match the first-person research summaries and figure-caption style.
 - [x] Give each study a standalone DOI link below its summary.
 - [x] Build and verify the two rendered research rows.
-- [ ] Deploy and verify the live homepage.
+- [x] Deploy and verify the live homepage (368df2c).
 
 ## Outstanding issues
 - Separate upkeep from November: the rejected private Showcase remains pending deletion in the Sites UI. See WORKLOG for its status.
@@ -18,4 +18,4 @@ Align the two Galactic science features on the homepage in style, length, paper-
 - The live homepage renders both edited rows.
 
 ## Next recommended steps
-Check the live Galactic science section after GitHub Pages deploys.
+Continue homepage updates as requested.
