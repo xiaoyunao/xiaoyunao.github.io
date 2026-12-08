@@ -2,6 +2,13 @@
 
 ## 2026-12-08
 
+### Align the two Galactic science introductions
+
+- Rewrote both homepage research rows as two similarly sized paragraphs covering data, methods and scientific results.
+- Placed each journal DOI in a matching standalone link below the text. Removed the inline proper-motion DOI, the generic Publications link and the citation in the proper-motion caption.
+- Production-safe Jekyll build and git diff --check pass. Rendered HTML confirms 72 words per topic, matched link placement, two descriptive captions and scope limited to Galactic science.
+- Next: verify the GitHub Pages deployment.
+
 ### Publish the formal Palomar 5 journal record
 
 - Goal: update the existing Palomar 5 record and homepage for DOI 10.3847/1538-4357/aec258.

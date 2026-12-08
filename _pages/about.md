@@ -34,12 +34,22 @@ redirect_from:
 <section class="research-section shell" id="research" aria-labelledby="galactic-heading">
 <header class="research-section-heading"><span class="section-number">01</span><h2 id="galactic-heading">Galactic science</h2></header>
 <div class="research-row">
-<div class="research-copy"><h3>Stellar streams and the Galactic halo</h3><p>I study how stellar streams trace the assembly and gravitational potential of the Milky Way. My work on <strong>Palomar 5</strong> combines deep DESI Legacy Surveys imaging, photometric member selection, distance information and corrections for spatially varying survey depth.</p><p>I measure the stream track and cross-stream width, and compare the observed morphology with dynamical stream models to investigate the inner Galactic halo. I also work with Gaia astrometry and DESI spectroscopy to connect stream morphology with stellar kinematics and populations, and am interested in dwarf galaxies and tidal structures around nearby galaxies.</p><a class="text-link" href="https://doi.org/10.3847/1538-4357/aec258">Palomar 5 paper in The Astrophysical Journal <span aria-hidden="true">↗</span></a></div>
-<figure class="research-figure"><a href="{{ '/images/research/pal5-structure.png' | relative_url }}"><img src="{{ '/images/research/pal5-structure.png' | relative_url }}" alt="Stellar density, track, width and star counts along the Palomar 5 stream" width="1356" height="1293" loading="lazy"></a><figcaption>The structure of the Palomar 5 stellar stream.</figcaption></figure>
+<div class="research-copy">
+<h3>Stellar streams and the Galactic halo</h3>
+<p>I map the <strong>Palomar 5 stellar stream</strong> using deep imaging from DESI Legacy Surveys DR10. I select likely stream members from their colors and magnitudes, then account for the changing distance along the stream and variations in imaging depth.</p>
+<p>I measure the stream track and width and compare them with dynamical models to constrain the Milky Way's inner halo potential. The fits favor an oblate inner-halo potential within the adopted Galactic model.</p>
+<a class="text-link" href="https://doi.org/10.3847/1538-4357/aec258">Palomar 5 paper in The Astrophysical Journal <span aria-hidden="true">↗</span></a>
+</div>
+<figure class="research-figure"><a href="{{ '/images/research/pal5-structure.png' | relative_url }}"><img src="{{ '/images/research/pal5-structure.png' | relative_url }}" alt="Stellar density, track, width and star counts along the Palomar 5 stream" width="1356" height="1293" loading="lazy"></a><figcaption>Stellar density, track and width along the Palomar 5 stream.</figcaption></figure>
 </div>
 <div class="research-row">
-<div class="research-copy"><h3>Deep proper motions</h3><p>My <a href="https://doi.org/10.3847/1538-3881/adb72c">SDSS–DESI proper-motion work</a> uses imaging separated by roughly 13 years, with galaxies providing a stable reference frame. The catalog extends to approximately <em>r</em> = 23 over 12,589 square degrees, complementing Gaia at faint magnitudes.</p><p>I use these measurements with photometric and spectroscopic information to identify distant stellar populations and study substructures in the Galactic halo.</p><a class="text-link" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">↗</span></a></div>
-<figure class="research-figure"><a href="{{ '/images/proper_motion.png' | relative_url }}"><img src="{{ '/images/proper_motion.png' | relative_url }}" alt="Sky maps of proper-motion offsets and uncertainties across the SDSS–DESI footprint" width="1202" height="746" loading="lazy"></a><figcaption>Proper-motion offsets and uncertainties across the SDSS–DESI survey footprint. <a href="https://doi.org/10.3847/1538-3881/adb72c">Xiao et al., The Astronomical Journal (2025).</a></figcaption></figure>
+<div class="research-copy">
+<h3>Deep proper motions</h3>
+<p>I measure <strong>stellar proper motions</strong> by comparing SDSS and DESI imaging taken roughly 13 years apart. I use galaxies to establish a common astrometric reference frame and correct systematic offsets between the two sets of observations.</p>
+<p>The catalog reaches approximately <em>r</em> = 23 across 12,589 square degrees, complementing Gaia at faint magnitudes. I combine these measurements with photometry and spectroscopy to identify distant stellar populations and study structure in the Galactic halo.</p>
+<a class="text-link" href="https://doi.org/10.3847/1538-3881/adb72c">SDSS–DESI proper-motion paper in The Astronomical Journal <span aria-hidden="true">↗</span></a>
+</div>
+<figure class="research-figure"><a href="{{ '/images/proper_motion.png' | relative_url }}"><img src="{{ '/images/proper_motion.png' | relative_url }}" alt="Sky maps of proper-motion offsets and uncertainties across the SDSS–DESI footprint" width="1202" height="746" loading="lazy"></a><figcaption>Proper-motion offsets and uncertainties across the SDSS–DESI survey footprint.</figcaption></figure>
 </div>
 </section>
 
