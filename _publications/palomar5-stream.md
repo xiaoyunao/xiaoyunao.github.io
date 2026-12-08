@@ -1,21 +1,22 @@
 ---
-title: "Characterizing the Palomar 5 Stream: HDBSCAN Analysis and Galactic Halo Constraints"
+title: "The Palomar 5 Stellar Stream in DESI Legacy Surveys DR10: Wide-field Morphology and Constraints on the Inner Halo Potential Shape"
 collection: "publications"
 permalink: "/publication/palomar5-stream/"
-date: "2025-04-14"
-status: "preprint"
+date: "2026-12-08"
+status: "published"
 role: "first-author"
-authors: ["Yun-Ao Xiao", "Hu Zou", "Lu Feng", "Wei-Jian Guo", "Niu Li", "Wen-Xiong Li", "Shu-Fei Liu", "Gaurav Singh", "Ji-Peng Sui", "Jia-Li Wang", "Sui-Jian Xue"]
-venue: "arXiv:2504.09964"
-paperurl: "https://arxiv.org/abs/2504.09964"
+authors: ["Yun-Ao Xiao", "Hu Zou", "Lu Feng", "Jinfu Gou", "Wei-Jian Guo", "Niu Li", "Wenxiong Li", "Shufei Liu", "Haoming Song", "Jipeng Sui", "Xi Tan", "Jingyi Zhang"]
+venue: "The Astrophysical Journal, 1013, 118"
+paperurl: "https://doi.org/10.3847/1538-4357/aec258"
+doi: "10.3847/1538-4357/aec258"
 arxiv: "2504.09964"
-excerpt: "An investigation of the Palomar 5 stellar stream using HDBSCAN member selection and mock stream models to explore its structure and constrain the Galactic halo."
+excerpt: "A wide-field map of the Palomar 5 stream from DESI Legacy Surveys DR10, with dynamical fits to the stream track and width that favor an oblate inner-halo potential under the adopted Milky Way model."
 share: false
 comments: false
-verified_on: "2026-10-04"
-sources: ["https://arxiv.org/abs/2504.09964"]
+verified_on: "2026-12-08"
+sources: ["https://doi.org/10.3847/1538-4357/aec258", "https://arxiv.org/abs/2504.09964", "https://orcid.org/0009-0004-2243-8289"]
 ---
 
-An investigation of the Palomar 5 stellar stream using HDBSCAN member selection and mock stream models to explore its structure and constrain the Galactic halo.
+I map the Palomar 5 stellar stream with DESI Legacy Surveys DR10 imaging, accounting for changes in stellar distance along the stream and in imaging depth across the field. Dynamical fits to the measured stream track and width favor an oblate inner-halo potential under the adopted Milky Way model.
 
-[Read the preprint](https://arxiv.org/abs/2504.09964)
+[Read the published paper](https://doi.org/10.3847/1538-4357/aec258) · [arXiv](https://arxiv.org/abs/2504.09964)

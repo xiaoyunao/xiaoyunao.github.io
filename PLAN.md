@@ -1,23 +1,21 @@
 # Current plan
 
 ## Objective
-Remove redundant co-author reminders from the official publication list. The separate ChatGPT Showcase has been rejected and must not be recreated.
+Update the Palomar 5 homepage and publication record for The Astrophysical Journal article, DOI 10.3847/1538-4357/aec258.
 
 ## Milestones
-- [x] Inspect canonical homepage status, history and continuity docs.
-- [x] Remove `(including Yun-Ao Xiao)` from abbreviated author lines.
-- [x] Build and validate all 11 publications and retained full-author disclosures.
-- [x] Delete independent local Showcase project and deployment archive; confirm no Showcase repo was created in the user's GitHub account.
-- [x] Publish homepage correction and verify live HTML (6f10457).
-- [ ] Delete the private hosted Showcase through Sites UI; no delete API is available and browser management failed.
+- [x] Cross-check title, author order, citation, and dates against IOP, Crossref, arXiv and ORCID.
+- [x] Update the existing paper, link the DOI from the homepage, and omit empty preprint navigation.
+- [x] Validate the production build and rendered publication sections and links.
+- [ ] Publish via GitHub Pages and verify the live homepage, list and detail page.
 
 ## Outstanding issues
-- Private Sites project appgprj_6aea8c24ed0c8191af6fa5dea4a432fb / slug yunao-xiao-research remains pending deletion.
-- Existing untracked .DS_Store stays untouched.
+- Separate upkeep from November: the rejected private Showcase remains pending deletion in the Sites UI. See WORKLOG for its status.
 
 ## Validation criteria
-- No redundant including suffix in live publication summaries.
-- All publication metadata, author lists, homepage sections and stream assets preserved.
+- The existing Palomar 5 detail URL resolves and displays the verified 2026 journal citation.
+- The publication list shows 11 journal articles, with Palomar 5 first among two first-author papers.
+- The list and detail expose journal and arXiv links. The homepage opens the DOI directly.
 
 ## Next recommended steps
-Homepage correction is live. Delete the rejected private Site from Sites management when accessible; its public access has already been removed.
+Verify the live deployment after the production build passes.

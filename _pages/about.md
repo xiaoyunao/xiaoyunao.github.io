@@ -5,7 +5,7 @@ title: "Yun-Ao Xiao"
 seo_title: "Yun-Ao Xiao (Yunao Xiao) | Astronomy"
 excerpt: "Yun-Ao Xiao (Yunao Xiao, 肖云奥, xiaoyunao), astronomy PhD student at NAOC. Galactic science, stellar streams, astrometry, time-domain surveys, and asteroids."
 author_profile: false
-last_modified_at: 2026-10-27
+last_modified_at: 2026-12-08
 redirect_from:
   - /about/
   - /about.html
@@ -34,7 +34,7 @@ redirect_from:
 <section class="research-section shell" id="research" aria-labelledby="galactic-heading">
 <header class="research-section-heading"><span class="section-number">01</span><h2 id="galactic-heading">Galactic science</h2></header>
 <div class="research-row">
-<div class="research-copy"><h3>Stellar streams and the Galactic halo</h3><p>I study how stellar streams trace the assembly and gravitational potential of the Milky Way. My work on <strong>Palomar 5</strong> combines deep DESI Legacy Surveys imaging, photometric member selection, distance information and corrections for spatially varying survey depth.</p><p>I measure the stream track and cross-stream width, and compare the observed morphology with dynamical stream models to investigate the inner Galactic halo. I also work with Gaia astrometry and DESI spectroscopy to connect stream morphology with stellar kinematics and populations, and am interested in dwarf galaxies and tidal structures around nearby galaxies.</p></div>
+<div class="research-copy"><h3>Stellar streams and the Galactic halo</h3><p>I study how stellar streams trace the assembly and gravitational potential of the Milky Way. My work on <strong>Palomar 5</strong> combines deep DESI Legacy Surveys imaging, photometric member selection, distance information and corrections for spatially varying survey depth.</p><p>I measure the stream track and cross-stream width, and compare the observed morphology with dynamical stream models to investigate the inner Galactic halo. I also work with Gaia astrometry and DESI spectroscopy to connect stream morphology with stellar kinematics and populations, and am interested in dwarf galaxies and tidal structures around nearby galaxies.</p><a class="text-link" href="https://doi.org/10.3847/1538-4357/aec258">Palomar 5 paper in The Astrophysical Journal <span aria-hidden="true">↗</span></a></div>
 <figure class="research-figure"><a href="{{ '/images/research/pal5-structure.png' | relative_url }}"><img src="{{ '/images/research/pal5-structure.png' | relative_url }}" alt="Stellar density, track, width and star counts along the Palomar 5 stream" width="1356" height="1293" loading="lazy"></a><figcaption>The structure of the Palomar 5 stellar stream.</figcaption></figure>
 </div>
 <div class="research-row">

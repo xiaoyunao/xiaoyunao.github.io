@@ -16,7 +16,7 @@ Figure rectangles were rendered directly from the PDFs with PyMuPDF at 3 pixels 
 
 ## Copy boundaries
 
-- Palomar 5: photometric selection, distance-dependent filtering, depth response, morphology, stream modeling and halo science. No numerical halo posterior is exposed in the homepage text; existing publication status is preserved.
+- Palomar 5: photometric selection, distance-dependent filtering, depth response, morphology, stream modeling and halo science. The homepage links directly to the published Palomar 5 article.
 - GOTTA: known-object association, calibration/quality diagnostics, photometry and period analysis. The rotation example distinguishes a reliable solution from a tentative candidate.
 - SHARP: dynamic survey scheduling, known-object recovery, unmatched-source tracklets/linkages, short-arc screening, human image review and follow-up. Unidentified linkages are not called confirmed new discoveries.
 - The user's explicit statement supplies the additional responsibility for trail detection and photometry. The drafts discuss trailing limitations but do not establish a standalone validated trail-detector performance result, so the homepage makes no performance claim.

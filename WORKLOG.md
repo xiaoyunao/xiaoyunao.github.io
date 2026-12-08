@@ -1,5 +1,15 @@
 # Work log
 
+## 2026-12-08
+
+### Publish the formal Palomar 5 journal record
+
+- Goal: update the existing Palomar 5 record and homepage for DOI 10.3847/1538-4357/aec258.
+- Sources: verified IOP citation metadata and publisher-deposited Crossref record against ORCID and arXiv v2. Online December 8, issue December 10, The Astrophysical Journal 1013(1), 118. Use online date and IOP spellings for all 12 authors.
+- Files: homepage DOI link, publication detail and list, source notes, changelog and continuity docs. The existing detail URL and arXiv link carry forward. List now shows 11 journal articles, two first-author papers and nine co-authored papers.
+- Commands and checks: status/branch/fetch/history, curl for primary records, production-safe Jekyll build, focused generated-HTML assertions for the three pages, and git diff --check. All passed.
+- Next: push main and verify the deployed pages.
+
 ## 2026-11-04
 
 ### Remove redundant authorship reminders from publication summaries

@@ -1,3 +1,7 @@
+## 2026-12-08
+
+- List the Palomar 5 paper as a first-author Astrophysical Journal article and link the journal version from the homepage.
+
 ## 2026-10-27
 
 - Refine the galaxy scene with a new disk texture and cleaner controls; begin at 0 Gyr and speed playback up by 60%.
